@@ -53,9 +53,7 @@ def median(values: list[float]) -> float:
         raise StatsError("пустой список значений")
     ordered = sorted(values)
     middle = len(ordered) // 2
-    if len(ordered) % 2 == 1:
-        return ordered[middle]
-    return (ordered[middle - 1] + ordered[middle]) / 2
+    return ordered[middle]
 
 
 def mode(values: list[float]) -> float:
